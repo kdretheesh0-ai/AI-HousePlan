@@ -1,0 +1,96 @@
+Model: gemini-flash-latest
+Response:
+{
+  "floor": "ground",
+  "project": {
+    "width": 38,
+    "height": 48
+  },
+  "rooms": [
+    {
+      "name": "Kitchen",
+      "x": 5.75,
+      "y": 2.75,
+      "width": 10,
+      "height": 11
+    },
+    {
+      "name": "Dining",
+      "x": 16.5,
+      "y": 2.75,
+      "width": 10,
+      "height": 11
+    },
+    {
+      "name": "Puja",
+      "x": 27.25,
+      "y": 2.75,
+      "width": 5.5,
+      "height": 11
+    },
+    {
+      "name": "Toilet",
+      "x": 5.75,
+      "y": 14.5,
+      "width": 10,
+      "height": 6.25
+    },
+    {
+      "name": "Hall",
+      "x": 16.5,
+      "y": 14.5,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "name": "Master Bedroom",
+      "x": 5.75,
+      "y": 21.5,
+      "width": 10,
+      "height": 16
+    },
+    {
+      "name": "Portico",
+      "x": 16.5,
+      "y": 31.25,
+      "width": 21.75,
+      "height": 16
+    },
+    {
+      "name": "External Toilet",
+      "x": 5.75,
+      "y": 38.25,
+      "width": 6,
+      "height": 4
+    }
+  ],
+  "walls": [
+    {"start": [5, 2], "end": [33, 2], "thickness": 0.75},
+    {"start": [5, 2], "end": [5, 38.75], "thickness": 0.75},
+    {"start": [33, 2], "end": [33, 30.5], "thickness": 0.75},
+    {"start": [5, 13.75], "end": [33, 13.75], "thickness": 0.75},
+    {"start": [15.75, 2], "end": [15.75, 13.75], "thickness": 0.75},
+    {"start": [26.5, 2], "end": [26.5, 13.75], "thickness": 0.75},
+    {"start": [5, 20.75], "end": [15.75, 20.75], "thickness": 0.75},
+    {"start": [15.75, 13.75], "end": [15.75, 38.75], "thickness": 0.75},
+    {"start": [15.75, 30.5], "end": [33, 30.5], "thickness": 0.75},
+    {"start": [5, 38.75], "end": [15.75, 38.75], "thickness": 0.75}
+  ],
+  "doors": [
+    {"x": 15.75, "y": 25, "width": 3, "label": "D"},
+    {"x": 15.75, "y": 17, "width": 2.5, "label": "D1"},
+    {"x": 28, "y": 30.5, "width": 4, "label": "MD"},
+    {"x": 28, "y": 13.75, "width": 2.5, "label": "PD"},
+    {"x": 25, "y": 48, "width": 10, "label": "MG"}
+  ],
+  "windows": [
+    {"x": 12, "y": 2, "width": 3, "dir": "x", "label": "W"},
+    {"x": 22, "y": 2, "width": 3, "dir": "x", "label": "W"},
+    {"x": 30, "y": 2, "width": 2, "dir": "x", "label": "V"},
+    {"x": 5, "y": 8, "width": 3, "dir": "y", "label": "W"},
+    {"x": 5, "y": 17, "width": 2, "dir": "y", "label": "V"},
+    {"x": 5, "y": 30, "width": 3, "dir": "y", "label": "W"},
+    {"x": 33, "y": 22, "width": 4, "dir": "y", "label": "W1"},
+    {"x": 24, "y": 30.5, "width": 3, "dir": "x", "label": "W2"}
+  ]
+}

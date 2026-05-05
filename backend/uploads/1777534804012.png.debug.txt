@@ -1,0 +1,220 @@
+Model: gemini-flash-latest
+Response:
+```json
+{
+  "project": {
+    "width": 38,
+    "height": 48
+  },
+  "rooms": [
+    {
+      "name": "Kitchen",
+      "x": 5.75,
+      "y": 2.75,
+      "width": 10,
+      "height": 11,
+      "type": "room"
+    },
+    {
+      "name": "Dining",
+      "x": 16.125,
+      "y": 2.75,
+      "width": 10,
+      "height": 11,
+      "type": "room"
+    },
+    {
+      "name": "Puja",
+      "x": 26.5,
+      "y": 2.75,
+      "width": 5.5,
+      "height": 11,
+      "type": "room"
+    },
+    {
+      "name": "Toilet",
+      "x": 5.75,
+      "y": 14.125,
+      "width": 10,
+      "height": 6.25,
+      "type": "room"
+    },
+    {
+      "name": "Master Bedroom",
+      "x": 5.75,
+      "y": 20.75,
+      "width": 10,
+      "height": 16.5,
+      "type": "room"
+    },
+    {
+      "name": "Hall",
+      "x": 16.125,
+      "y": 14.125,
+      "width": 16.125,
+      "height": 23.125,
+      "type": "room"
+    },
+    {
+      "name": "Portico",
+      "x": 11.25,
+      "y": 38,
+      "width": 21.75,
+      "height": 10,
+      "type": "portico"
+    },
+    {
+      "name": "Entry Steps",
+      "x": 23,
+      "y": 38,
+      "width": 6,
+      "height": 2,
+      "type": "steps"
+    },
+    {
+      "name": "External Toilet",
+      "x": 5.75,
+      "y": 38,
+      "width": 6,
+      "height": 4,
+      "type": "room"
+    }
+  ],
+  "walls": [
+    {
+      "start": [5, 2],
+      "end": [33, 2],
+      "thickness": 0.75,
+      "is_exterior": true
+    },
+    {
+      "start": [5, 2],
+      "end": [5, 38],
+      "thickness": 0.75,
+      "is_exterior": true
+    },
+    {
+      "start": [33, 2],
+      "end": [33, 38],
+      "thickness": 0.75,
+      "is_exterior": true
+    },
+    {
+      "start": [5, 38],
+      "end": [33, 38],
+      "thickness": 0.75,
+      "is_exterior": true
+    },
+    {
+      "start": [5, 13.75],
+      "end": [33, 13.75],
+      "thickness": 0.375,
+      "is_exterior": false
+    },
+    {
+      "start": [15.75, 2],
+      "end": [15.75, 13.75],
+      "thickness": 0.375,
+      "is_exterior": false
+    },
+    {
+      "start": [26.125, 2],
+      "end": [26.125, 13.75],
+      "thickness": 0.375,
+      "is_exterior": false
+    },
+    {
+      "start": [5, 20.375],
+      "end": [15.75, 20.375],
+      "thickness": 0.375,
+      "is_exterior": false
+    },
+    {
+      "start": [15.75, 13.75],
+      "end": [15.75, 38],
+      "thickness": 0.375,
+      "is_exterior": false
+    }
+  ],
+  "doors": [
+    {
+      "x": 26,
+      "y": 38,
+      "width": 4,
+      "angle": 0,
+      "is_main": true
+    },
+    {
+      "x": 15.75,
+      "y": 22,
+      "width": 3,
+      "angle": 90,
+      "is_main": false
+    },
+    {
+      "x": 15.75,
+      "y": 15,
+      "width": 2.5,
+      "angle": 90,
+      "is_main": false
+    },
+    {
+      "x": 26.125,
+      "y": 12,
+      "width": 2.5,
+      "angle": 90,
+      "is_main": false
+    }
+  ],
+  "windows": [
+    {
+      "x": 10,
+      "y": 2,
+      "width": 4,
+      "dir": "x"
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "width": 4,
+      "dir": "y"
+    },
+    {
+      "x": 21,
+      "y": 2,
+      "width": 4,
+      "dir": "x"
+    },
+    {
+      "x": 29,
+      "y": 2,
+      "width": 2,
+      "dir": "x"
+    },
+    {
+      "x": 33,
+      "y": 25,
+      "width": 6,
+      "dir": "y"
+    },
+    {
+      "x": 20,
+      "y": 38,
+      "width": 4,
+      "dir": "x"
+    },
+    {
+      "x": 5,
+      "y": 28,
+      "width": 4,
+      "dir": "y"
+    },
+    {
+      "x": 5,
+      "y": 17,
+      "width": 2,
+      "dir": "y"
+    }
+  ]
+}
+```

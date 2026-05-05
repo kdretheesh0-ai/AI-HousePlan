@@ -1,0 +1,259 @@
+Model: gemini-2.5-flash
+Response:
+```json
+{
+  "project": {
+    "name": "Floor Plan",
+    "width": 38,
+    "height": 48
+  },
+  "rooms": [
+    {
+      "name": "KITCHEN",
+      "x": 5,
+      "y": 2,
+      "width": 10,
+      "height": 11
+    },
+    {
+      "name": "DINING",
+      "x": 15,
+      "y": 2,
+      "width": 10,
+      "height": 11
+    },
+    {
+      "name": "PUJA",
+      "x": 27.5,
+      "y": 2,
+      "width": 5.5,
+      "height": 11
+    },
+    {
+      "name": "TOILET",
+      "x": 5,
+      "y": 13,
+      "width": 10,
+      "height": 6.25
+    },
+    {
+      "name": "MASTER BEDROOM",
+      "x": 5,
+      "y": 19.25,
+      "width": 10,
+      "height": 16
+    },
+    {
+      "name": "HALL",
+      "x": 15,
+      "y": 13,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "name": "TOILET",
+      "x": 5,
+      "y": 35.25,
+      "width": 6,
+      "height": 4
+    },
+    {
+      "name": "PORTICO",
+      "x": 11.25,
+      "y": 29,
+      "width": 21.75,
+      "height": 16
+    }
+  ],
+  "doors": [
+    {
+      "x": 15,
+      "y": 7.5,
+      "width": 3,
+      "angle": 90
+    },
+    {
+      "x": 27.5,
+      "y": 7.5,
+      "width": 3,
+      "angle": 90
+    },
+    {
+      "x": 15,
+      "y": 16.125,
+      "width": 3,
+      "angle": 90
+    },
+    {
+      "x": 15,
+      "y": 21,
+      "width": 3,
+      "angle": 90
+    },
+    {
+      "x": 15,
+      "y": 27.25,
+      "width": 3,
+      "angle": 90
+    },
+    {
+      "x": 23,
+      "y": 29,
+      "width": 3,
+      "angle": 0
+    },
+    {
+      "x": 8,
+      "y": 35.25,
+      "width": 3,
+      "angle": 0
+    },
+    {
+      "x": 22.125,
+      "y": 45,
+      "width": 3,
+      "angle": 0
+    }
+  ],
+  "windows": [
+    {
+      "x": 10,
+      "y": 2,
+      "width": 4,
+      "dir": "x"
+    },
+    {
+      "x": 20,
+      "y": 2,
+      "width": 4,
+      "dir": "x"
+    },
+    {
+      "x": 30.25,
+      "y": 2,
+      "width": 4,
+      "dir": "x"
+    },
+    {
+      "x": 5,
+      "y": 7.5,
+      "width": 4,
+      "dir": "y"
+    },
+    {
+      "x": 5,
+      "y": 16.125,
+      "width": 4,
+      "dir": "y"
+    },
+    {
+      "x": 5,
+      "y": 27.25,
+      "width": 4,
+      "dir": "y"
+    },
+    {
+      "x": 33,
+      "y": 21,
+      "width": 4,
+      "dir": "y"
+    },
+    {
+      "x": 23,
+      "y": 29,
+      "width": 4,
+      "dir": "x"
+    }
+  ],
+  "furnitures": [
+    {
+      "type": "stove",
+      "x": 7,
+      "y": 4,
+      "width": 2,
+      "height": 2,
+      "rotation": 0
+    },
+    {
+      "type": "sink",
+      "x": 13,
+      "y": 4,
+      "width": 2,
+      "height": 2,
+      "rotation": 0
+    },
+    {
+      "type": "fridge",
+      "x": 13,
+      "y": 11,
+      "width": 2,
+      "height": 2,
+      "rotation": 0
+    },
+    {
+      "type": "table",
+      "x": 20,
+      "y": 7.5,
+      "width": 4,
+      "height": 6,
+      "rotation": 0
+    },
+    {
+      "type": "toilet",
+      "x": 7,
+      "y": 15,
+      "width": 2,
+      "height": 2,
+      "rotation": 0
+    },
+    {
+      "type": "sofa",
+      "x": 28,
+      "y": 16,
+      "width": 2,
+      "height": 6,
+      "rotation": 90
+    },
+    {
+      "type": "sofa",
+      "x": 28,
+      "y": 26,
+      "width": 2,
+      "height": 4,
+      "rotation": 90
+    },
+    {
+      "type": "sofa",
+      "x": 18,
+      "y": 26,
+      "width": 2,
+      "height": 2,
+      "rotation": 0
+    },
+    {
+      "type": "table",
+      "x": 23,
+      "y": 21,
+      "width": 3,
+      "height": 3,
+      "rotation": 0
+    },
+    {
+      "type": "bed",
+      "x": 10,
+      "y": 27.25,
+      "width": 6,
+      "height": 8,
+      "rotation": 0
+    },
+    {
+      "type": "car",
+      "x": 21.25,
+      "y": 37,
+      "width": 6,
+      "height": 12,
+      "rotation": 0
+    }
+  ]
+}
+```

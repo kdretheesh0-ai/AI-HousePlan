@@ -1,0 +1,78 @@
+Model: gemini-flash-latest
+Response:
+{
+  "floor": "ground",
+  "project": {
+    "width": 27.0,
+    "height": 25.0
+  },
+  "rooms": [
+    {
+      "name": "Bedroom",
+      "x": 0.75,
+      "y": 0.75,
+      "width": 11.0,
+      "height": 12.0
+    },
+    {
+      "name": "Bedroom",
+      "x": 0.75,
+      "y": 14.25,
+      "width": 11.0,
+      "height": 10.0
+    },
+    {
+      "name": "Bedroom",
+      "x": 14.25,
+      "y": 6.75,
+      "width": 12.0,
+      "height": 13.0
+    },
+    {
+      "name": "Bath",
+      "x": 11.75,
+      "y": 12.75,
+      "width": 6.0,
+      "height": 4.0
+    },
+    {
+      "name": "Bath",
+      "x": 20.25,
+      "y": 19.75,
+      "width": 6.0,
+      "height": 4.5
+    },
+    {
+      "name": "Stairs",
+      "x": 11.75,
+      "y": 0.75,
+      "width": 14.5,
+      "height": 6.0
+    }
+  ],
+  "walls": [
+    {"start": [0, 0], "end": [27, 0], "thickness": 0.75},
+    {"start": [27, 0], "end": [27, 25], "thickness": 0.75},
+    {"start": [27, 25], "end": [0, 25], "thickness": 0.75},
+    {"start": [0, 25], "end": [0, 0], "thickness": 0.75},
+    {"start": [11, 0], "end": [11, 12], "thickness": 0.375},
+    {"start": [0, 12], "end": [11, 12], "thickness": 0.375},
+    {"start": [0, 14.25], "end": [11, 14.25], "thickness": 0.375},
+    {"start": [11, 14.25], "end": [11, 25], "thickness": 0.375},
+    {"start": [14.25, 6.75], "end": [14.25, 19.75], "thickness": 0.375},
+    {"start": [14.25, 6.75], "end": [27, 6.75], "thickness": 0.375},
+    {"start": [14.25, 19.75], "end": [27, 19.75], "thickness": 0.375}
+  ],
+  "doors": [
+    {"x": 11, "y": 10, "width": 2.5, "angle": 90},
+    {"x": 11, "y": 16, "width": 2.5, "angle": 90},
+    {"x": 14.25, "y": 18, "width": 2.5, "angle": 270},
+    {"x": 13, "y": 14.25, "width": 2.5, "angle": 0},
+    {"x": 22, "y": 19.75, "width": 2.5, "angle": 0}
+  ],
+  "windows": [
+    {"x": 0, "y": 3, "width": 3, "dir": "y"},
+    {"x": 0, "y": 20, "width": 3, "dir": "y"},
+    {"x": 27, "y": 12, "width": 4, "dir": "y"}
+  ]
+}

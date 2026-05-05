@@ -1,0 +1,103 @@
+Model: gemini-flash-latest
+Response:
+{
+  "floor": "ground",
+  "project": {
+    "width": 42.0,
+    "height": 40.0
+  },
+  "rooms": [
+    {
+      "name": "Bedroom 2",
+      "x": 0.75,
+      "y": 0.75,
+      "width": 11.5,
+      "height": 12.0
+    },
+    {
+      "name": "Common Toilet",
+      "x": 13.0,
+      "y": 0.75,
+      "width": 7.0,
+      "height": 6.0
+    },
+    {
+      "name": "Living Room",
+      "x": 13.0,
+      "y": 7.5,
+      "width": 16.5,
+      "height": 21.0
+    },
+    {
+      "name": "Dining Area",
+      "x": 13.0,
+      "y": 28.5,
+      "width": 11.5,
+      "height": 10.75
+    },
+    {
+      "name": "Master Bdrm",
+      "x": 0.75,
+      "y": 22.75,
+      "width": 13.0,
+      "height": 16.5
+    },
+    {
+      "name": "Attached Toilet",
+      "x": 0.75,
+      "y": 13.5,
+      "width": 6.0,
+      "height": 8.0
+    },
+    {
+      "name": "Kitchen",
+      "x": 17.25,
+      "y": 29.25,
+      "width": 12.0,
+      "height": 10.0
+    },
+    {
+      "name": "Car Parking Portico",
+      "x": 30.25,
+      "y": 0.75,
+      "width": 12.0,
+      "height": 17.5
+    },
+    {
+      "name": "Utility Area 1",
+      "x": 30.0,
+      "y": 25.25,
+      "width": 6.0,
+      "height": 4.0
+    },
+    {
+      "name": "Utility Area 2",
+      "x": 30.0,
+      "y": 35.25,
+      "width": 6.0,
+      "height": 4.0
+    }
+  ],
+  "walls": [
+    {"start": [0, 0.375], "end": [42, 0.375], "thickness": 0.75},
+    {"start": [0, 39.625], "end": [30, 39.625], "thickness": 0.75},
+    {"start": [0.375, 0], "end": [0.375, 40], "thickness": 0.75},
+    {"start": [29.625, 0], "end": [29.625, 40], "thickness": 0.75},
+    {"start": [12.625, 0.75], "end": [12.625, 12.75], "thickness": 0.75},
+    {"start": [13.375, 22.75], "end": [13.375, 39.25], "thickness": 0.75},
+    {"start": [17.25, 29.25], "end": [17.25, 39.25], "thickness": 0.75}
+  ],
+  "doors": [
+    {"x": 17.25, "y": 21.0, "width": 4.0, "angle": 0},
+    {"x": 12.25, "y": 11.0, "width": 3.0, "angle": 90},
+    {"x": 13.75, "y": 24.0, "width": 3.0, "angle": 270},
+    {"x": 13.75, "y": 5.0, "width": 2.5, "angle": 270},
+    {"x": 6.75, "y": 17.0, "width": 2.5, "angle": 0}
+  ],
+  "windows": [
+    {"x": 6.0, "y": 0.0, "width": 4.0, "dir": "x"},
+    {"x": 20.0, "y": 0.0, "width": 5.0, "dir": "x"},
+    {"x": 0.0, "y": 31.0, "width": 4.0, "dir": "y"},
+    {"x": 23.0, "y": 40.0, "width": 4.0, "dir": "x"}
+  ]
+}

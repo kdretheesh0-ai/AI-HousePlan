@@ -1,0 +1,70 @@
+Model: gemini-flash-latest
+Response:
+{
+  "project": {
+    "width": 29.5,
+    "height": 52.0
+  },
+  "rooms": [
+    {"name": "Master Bedroom", "x": 0.75, "y": 0.75, "width": 11.0, "height": 16.0, "type": "room"},
+    {"name": "Kids Bedroom", "x": 17.75, "y": 0.75, "width": 11.0, "height": 16.0, "type": "room"},
+    {"name": "Toilet 1", "x": 12.125, "y": 0.75, "width": 5.0, "height": 7.5, "type": "room"},
+    {"name": "Toilet 2", "x": 12.125, "y": 8.625, "width": 5.0, "height": 8.0, "type": "room"},
+    {"name": "Puja", "x": 0.75, "y": 17.125, "width": 5.0, "height": 5.0, "type": "room"},
+    {"name": "Dining", "x": 0.75, "y": 22.5, "width": 11.0, "height": 8.0, "type": "room"},
+    {"name": "Kitchen", "x": 0.75, "y": 30.875, "width": 11.0, "height": 10.0, "type": "room"},
+    {"name": "Hall", "x": 12.125, "y": 17.125, "width": 16.625, "height": 24.125, "type": "room"},
+    {"name": "Portico", "x": 10.75, "y": 42.0, "width": 18.0, "height": 10.0, "type": "room"},
+    {"name": "External Toilet", "x": 0.75, "y": 42.0, "width": 5.0, "height": 5.5, "type": "room"}
+  ],
+  "walls": [
+    {"start": [0, 0], "end": [29.5, 0], "thickness": 0.75},
+    {"start": [29.5, 0], "end": [29.5, 42.0], "thickness": 0.75},
+    {"start": [29.5, 42.0], "end": [10.75, 42.0], "thickness": 0.75},
+    {"start": [10.75, 42.0], "end": [10.75, 52.0], "thickness": 0.75},
+    {"start": [10.75, 52.0], "end": [0, 52.0], "thickness": 0.75},
+    {"start": [0, 52.0], "end": [0, 0], "thickness": 0.75},
+    {"start": [11.75, 0.75], "end": [11.75, 16.75], "thickness": 0.375},
+    {"start": [17.125, 0.75], "end": [17.125, 16.75], "thickness": 0.375},
+    {"start": [12.125, 8.25], "end": [17.125, 8.25], "thickness": 0.375},
+    {"start": [0.75, 16.75], "end": [28.75, 16.75], "thickness": 0.375},
+    {"start": [5.75, 17.125], "end": [5.75, 22.125], "thickness": 0.375},
+    {"start": [0.75, 22.125], "end": [11.75, 22.125], "thickness": 0.375},
+    {"start": [0.75, 30.5], "end": [11.75, 30.5], "thickness": 0.375},
+    {"start": [11.75, 17.125], "end": [11.75, 41.25], "thickness": 0.375}
+  ],
+  "doors": [
+    {"x": 27.0, "y": 42.0, "width": 3.5, "is_main": true, "label": "MD"},
+    {"x": 11.75, "y": 16.75, "width": 3.0, "label": "D"},
+    {"x": 17.75, "y": 16.75, "width": 3.0, "label": "D"},
+    {"x": 12.125, "y": 7.5, "width": 2.5, "label": "D1"},
+    {"x": 12.125, "y": 16.625, "width": 2.5, "label": "D1"},
+    {"x": 5.75, "y": 19.625, "width": 2.5, "label": "PD"}
+  ],
+  "windows": [
+    {"x": 5.0, "y": 0, "width": 4.0, "dir": "x", "label": "W"},
+    {"x": 14.5, "y": 0, "width": 2.0, "dir": "x", "label": "V"},
+    {"x": 24.0, "y": 0, "width": 4.0, "dir": "x", "label": "W"},
+    {"x": 0, "y": 8.0, "width": 4.0, "dir": "y", "label": "W"},
+    {"x": 0, "y": 19.5, "width": 2.0, "dir": "y", "label": "V"},
+    {"x": 0, "y": 26.0, "width": 4.0, "dir": "y", "label": "W"},
+    {"x": 0, "y": 36.0, "width": 4.0, "dir": "y", "label": "W"},
+    {"x": 29.5, "y": 8.0, "width": 4.0, "dir": "y", "label": "W"},
+    {"x": 29.5, "y": 30.0, "width": 6.0, "dir": "y", "label": "W1"}
+  ],
+  "furnitures": [
+    {"type": "king_bed", "x": 1.5, "y": 8.0, "width": 6.5, "height": 7.0, "rotation": 90},
+    {"type": "wardrobe", "x": 1.5, "y": 1.0, "width": 10.0, "height": 2.0, "rotation": 0},
+    {"type": "king_bed", "x": 18.5, "y": 1.5, "width": 6.5, "height": 7.0, "rotation": 0},
+    {"type": "wardrobe", "x": 18.5, "y": 1.0, "width": 10.0, "height": 2.0, "rotation": 0},
+    {"type": "sofa_set", "x": 20.0, "y": 25.0, "width": 8.0, "height": 10.0, "rotation": 0},
+    {"type": "coffee_table", "x": 22.0, "y": 28.0, "width": 2.0, "height": 2.0, "rotation": 0},
+    {"type": "tv_unit", "x": 12.5, "y": 25.0, "width": 1.5, "height": 6.0, "rotation": 90},
+    {"type": "dining_table_6", "x": 2.0, "y": 23.0, "width": 8.0, "height": 5.0, "rotation": 0},
+    {"type": "kitchen_stove", "x": 2.0, "y": 39.0, "width": 2.5, "height": 1.5, "rotation": 0},
+    {"type": "kitchen_sink", "x": 9.0, "y": 39.0, "width": 2.0, "height": 1.5, "rotation": 0},
+    {"type": "wc", "x": 13.0, "y": 1.5, "width": 2.0, "height": 2.5, "rotation": 0},
+    {"type": "wc", "x": 13.0, "y": 13.5, "width": 2.0, "height": 2.5, "rotation": 0},
+    {"type": "plants", "x": 1.0, "y": 48.0, "width": 8.0, "height": 3.0, "rotation": 0}
+  ]
+}

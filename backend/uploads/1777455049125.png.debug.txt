@@ -1,0 +1,120 @@
+Model: gemini-flash-latest
+Response:
+{
+  "floor": "ground",
+  "project": {
+    "width": 47.25,
+    "height": 33.25
+  },
+  "rooms": [
+    {
+      "name": "Bedroom 2",
+      "x": 0.75,
+      "y": 0.75,
+      "width": 12.0,
+      "height": 11.0
+    },
+    {
+      "name": "Attached Toilet",
+      "x": 0.75,
+      "y": 12.5,
+      "width": 6.0,
+      "height": 8.0
+    },
+    {
+      "name": "Master Bdrm",
+      "x": 0.75,
+      "y": 21.25,
+      "width": 12.0,
+      "height": 11.25
+    },
+    {
+      "name": "Common Toilet",
+      "x": 13.5,
+      "y": 0.75,
+      "width": 7.0,
+      "height": 6.0
+    },
+    {
+      "name": "Living Room",
+      "x": 13.5,
+      "y": 7.5,
+      "width": 19.25,
+      "height": 13.25
+    },
+    {
+      "name": "Dining Area",
+      "x": 13.5,
+      "y": 21.5,
+      "width": 11.5,
+      "height": 11.0
+    },
+    {
+      "name": "Kitchen",
+      "x": 25.75,
+      "y": 21.5,
+      "width": 12.0,
+      "height": 11.0
+    },
+    {
+      "name": "Utility Area 1",
+      "x": 38.5,
+      "y": 21.5,
+      "width": 8.0,
+      "height": 5.0
+    },
+    {
+      "name": "Utility Area 2",
+      "x": 38.5,
+      "y": 27.25,
+      "width": 8.0,
+      "height": 5.25
+    },
+    {
+      "name": "Car Parking Portico",
+      "x": 34.25,
+      "y": 0.75,
+      "width": 12.25,
+      "height": 17.5
+    },
+    {
+      "name": "Entry Steps",
+      "x": 34.25,
+      "y": 19.0,
+      "width": 12.25,
+      "height": 13.5
+    }
+  ],
+  "walls": [
+    {"start": [0, 0], "end": [47.25, 0], "thickness": 0.75},
+    {"start": [0, 33.25], "end": [47.25, 33.25], "thickness": 0.75},
+    {"start": [0, 0], "end": [0, 33.25], "thickness": 0.75},
+    {"start": [47.25, 0], "end": [47.25, 33.25], "thickness": 0.75},
+    {"start": [12.75, 0], "end": [12.75, 33.25], "thickness": 0.75},
+    {"start": [33.5, 0], "end": [33.5, 33.25], "thickness": 0.75},
+    {"start": [0, 11.75], "end": [12.75, 11.75], "thickness": 0.75},
+    {"start": [0, 20.5], "end": [12.75, 20.5], "thickness": 0.75},
+    {"start": [12.75, 6.75], "end": [33.5, 6.75], "thickness": 0.75},
+    {"start": [12.75, 20.75], "end": [33.5, 20.75], "thickness": 0.75},
+    {"start": [25.0, 20.75], "end": [25.0, 33.25], "thickness": 0.75},
+    {"start": [37.75, 20.75], "end": [37.75, 33.25], "thickness": 0.75},
+    {"start": [37.75, 26.5], "end": [47.25, 26.5], "thickness": 0.75}
+  ],
+  "doors": [
+    {"x": 33.5, "y": 15.0, "width": 4.0, "angle": 0},
+    {"x": 12.75, "y": 10.0, "width": 3.0, "angle": 90},
+    {"x": 12.75, "y": 22.0, "width": 3.0, "angle": 90},
+    {"x": 13.5, "y": 5.0, "width": 2.5, "angle": 0},
+    {"x": 25.0, "y": 23.0, "width": 3.0, "angle": 90},
+    {"x": 6.75, "y": 20.5, "width": 2.5, "angle": 0}
+  ],
+  "windows": [
+    {"x": 6.0, "y": 0.0, "width": 4.0, "dir": "x"},
+    {"x": 0.0, "y": 5.5, "width": 4.0, "dir": "y"},
+    {"x": 0.0, "y": 27.0, "width": 4.0, "dir": "y"},
+    {"x": 6.0, "y": 33.25, "width": 4.0, "dir": "x"},
+    {"x": 23.0, "y": 0.0, "width": 4.0, "dir": "x"},
+    {"x": 33.5, "y": 10.0, "width": 4.0, "dir": "y"},
+    {"x": 31.0, "y": 33.25, "width": 4.0, "dir": "x"}
+  ]
+}

@@ -1,0 +1,135 @@
+Model: gemini-flash-latest
+Response:
+{
+  "project": {
+    "width": 45.75,
+    "height": 54.25
+  },
+  "rooms": [
+    {
+      "name": "Bedroom 2",
+      "x": 0.75,
+      "y": 0.75,
+      "width": 11.5,
+      "height": 12,
+      "type": "bedroom"
+    },
+    {
+      "name": "Common Toilet",
+      "x": 13,
+      "y": 0.75,
+      "width": 7,
+      "height": 6,
+      "type": "toilet"
+    },
+    {
+      "name": "Living Room",
+      "x": 13,
+      "y": 7.5,
+      "width": 16.5,
+      "height": 23.5,
+      "type": "living"
+    },
+    {
+      "name": "Attached Toilet",
+      "x": 0.75,
+      "y": 13.5,
+      "width": 6,
+      "height": 8,
+      "type": "toilet"
+    },
+    {
+      "name": "Master Bdrm",
+      "x": 0.75,
+      "y": 22.25,
+      "width": 13,
+      "height": 16.5,
+      "type": "bedroom"
+    },
+    {
+      "name": "Dining Area",
+      "x": 14.5,
+      "y": 31.75,
+      "width": 11.5,
+      "height": 12,
+      "type": "dining"
+    },
+    {
+      "name": "Kitchen",
+      "x": 26.75,
+      "y": 31.75,
+      "width": 12,
+      "height": 10,
+      "type": "kitchen"
+    },
+    {
+      "name": "Car Parking Portico",
+      "x": 30.25,
+      "y": 0.75,
+      "width": 12,
+      "height": 17.5,
+      "type": "portico"
+    },
+    {
+      "name": "Utility Area 1",
+      "x": 39.5,
+      "y": 31.75,
+      "width": 6,
+      "height": 4,
+      "type": "utility"
+    },
+    {
+      "name": "Utility Area 2",
+      "x": 39.5,
+      "y": 36.5,
+      "width": 6,
+      "height": 4,
+      "type": "utility"
+    }
+  ],
+  "walls": [
+    {"start": [0, 0], "end": [45.75, 0], "thickness": 0.75},
+    {"start": [0, 0], "end": [0, 54.25], "thickness": 0.75},
+    {"start": [45.75, 0], "end": [45.75, 54.25], "thickness": 0.75},
+    {"start": [0, 54.25], "end": [45.75, 54.25], "thickness": 0.75},
+    {"start": [12.25, 0], "end": [12.25, 12.75], "thickness": 0.75},
+    {"start": [0, 12.75], "end": [12.25, 12.75], "thickness": 0.75},
+    {"start": [12.25, 6.75], "end": [29.5, 6.75], "thickness": 0.75},
+    {"start": [29.5, 0], "end": [29.5, 31], "thickness": 0.75},
+    {"start": [0, 21.5], "end": [13.75, 21.5], "thickness": 0.75},
+    {"start": [13.75, 21.5], "end": [13.75, 54.25], "thickness": 0.75},
+    {"start": [26, 31], "end": [26, 54.25], "thickness": 0.75},
+    {"start": [38.75, 31], "end": [38.75, 54.25], "thickness": 0.75}
+  ],
+  "doors": [
+    {"x": 29.5, "y": 25, "width": 4, "is_main": true},
+    {"x": 12.25, "y": 10, "width": 3.5},
+    {"x": 13.75, "y": 23, "width": 3.5},
+    {"x": 26, "y": 32, "width": 3.5}
+  ],
+  "windows": [
+    {"x": 6, "y": 0, "width": 4, "dir": "x"},
+    {"x": 0, "y": 6, "width": 4, "dir": "y"},
+    {"x": 20, "y": 0, "width": 4, "dir": "x"},
+    {"x": 45.75, "y": 10, "width": 4, "dir": "y"},
+    {"x": 6, "y": 54.25, "width": 4, "dir": "x"},
+    {"x": 20, "y": 54.25, "width": 4, "dir": "x"},
+    {"x": 32, "y": 54.25, "width": 4, "dir": "x"}
+  ],
+  "furnitures": [
+    {"type": "king_bed", "x": 2, "y": 2, "width": 6.5, "height": 7, "rotation": 0},
+    {"type": "wardrobe", "x": 1, "y": 10, "width": 8, "height": 2, "rotation": 0},
+    {"type": "king_bed", "x": 2, "y": 25, "width": 6.5, "height": 7, "rotation": 0},
+    {"type": "wardrobe", "x": 11, "y": 25, "width": 2, "height": 8, "rotation": 90},
+    {"type": "sofa_set", "x": 15, "y": 10, "width": 12, "height": 10, "rotation": 0},
+    {"type": "coffee_table", "x": 20, "y": 15, "width": 4, "height": 2, "rotation": 0},
+    {"type": "tv_unit", "x": 28, "y": 15, "width": 1, "height": 6, "rotation": 90},
+    {"type": "dining_table_6", "x": 17, "y": 35, "width": 6, "height": 4, "rotation": 0},
+    {"type": "kitchen_stove", "x": 32, "y": 40, "width": 3, "height": 2, "rotation": 0},
+    {"type": "kitchen_sink", "x": 37, "y": 35, "width": 2, "height": 2, "rotation": 0},
+    {"type": "platform", "x": 27, "y": 35, "width": 10, "height": 2, "rotation": 0},
+    {"type": "car", "x": 33, "y": 5, "width": 6, "height": 12, "rotation": 0},
+    {"type": "wc", "x": 18, "y": 2, "width": 2, "height": 2, "rotation": 0},
+    {"type": "wash_basin", "x": 14, "y": 2, "width": 2, "height": 1.5, "rotation": 0}
+  ]
+}

@@ -1,0 +1,225 @@
+Model: gemini-flash-latest
+Response:
+{
+  "project": {
+    "width": 26,
+    "height": 31
+  },
+  "rooms": [
+    {
+      "name": "Kitchen",
+      "x": 19.42,
+      "y": 21.25,
+      "width": 5.83,
+      "height": 9.0,
+      "type": "room"
+    },
+    {
+      "name": "Store",
+      "x": 19.42,
+      "y": 16.62,
+      "width": 5.83,
+      "height": 3.87,
+      "type": "room"
+    },
+    {
+      "name": "Common Toilet",
+      "x": 0.75,
+      "y": 20.58,
+      "width": 4.33,
+      "height": 9.67,
+      "type": "room"
+    },
+    {
+      "name": "Bedroom 1",
+      "x": 7.5,
+      "y": 11.5,
+      "width": 10.0,
+      "height": 10.0,
+      "type": "room"
+    },
+    {
+      "name": "Bedroom 2",
+      "x": 15.5,
+      "y": 5.5,
+      "width": 10.0,
+      "height": 10.0,
+      "type": "room"
+    },
+    {
+      "name": "Lobby",
+      "x": 5.1,
+      "y": 16.6,
+      "width": 14.3,
+      "height": 13.6,
+      "type": "room"
+    },
+    {
+      "name": "O.T.S.",
+      "x": 20.6,
+      "y": 0.8,
+      "width": 5.4,
+      "height": 15.8,
+      "type": "room"
+    }
+  ],
+  "walls": [
+    {
+      "start": [0, 31],
+      "end": [26, 31],
+      "thickness": 0.75
+    },
+    {
+      "start": [26, 31],
+      "end": [26, 0],
+      "thickness": 0.75
+    },
+    {
+      "start": [0, 31],
+      "end": [0, 19],
+      "thickness": 0.75
+    },
+    {
+      "start": [0, 19],
+      "end": [26, 0],
+      "thickness": 0.75
+    },
+    {
+      "start": [19.42, 31],
+      "end": [19.42, 16.62],
+      "thickness": 0.37
+    },
+    {
+      "start": [19.42, 21.25],
+      "end": [26, 21.25],
+      "thickness": 0.37
+    },
+    {
+      "start": [19.42, 16.62],
+      "end": [26, 16.62],
+      "thickness": 0.37
+    },
+    {
+      "start": [5.08, 31],
+      "end": [5.08, 20.58],
+      "thickness": 0.37
+    },
+    {
+      "start": [0, 20.58],
+      "end": [5.08, 20.58],
+      "thickness": 0.37
+    }
+  ],
+  "doors": [
+    {
+      "x": 15.0,
+      "y": 31.0,
+      "width": 4.0,
+      "is_main": true
+    },
+    {
+      "x": 19.42,
+      "y": 22.0,
+      "width": 3.0
+    },
+    {
+      "x": 19.42,
+      "y": 17.5,
+      "width": 2.5
+    },
+    {
+      "x": 3.0,
+      "y": 20.58,
+      "width": 2.5
+    },
+    {
+      "x": 11.0,
+      "y": 19.0,
+      "width": 3.0
+    },
+    {
+      "x": 17.0,
+      "y": 14.0,
+      "width": 3.0
+    },
+    {
+      "x": 22.0,
+      "y": 5.0,
+      "width": 2.5
+    }
+  ],
+  "windows": [
+    {
+      "x": 22.0,
+      "y": 31.0,
+      "width": 3.0,
+      "dir": "x"
+    },
+    {
+      "x": 10.0,
+      "y": 31.0,
+      "width": 4.0,
+      "dir": "x"
+    },
+    {
+      "x": 0.0,
+      "y": 25.0,
+      "width": 2.0,
+      "dir": "y"
+    },
+    {
+      "x": 4.0,
+      "y": 16.0,
+      "width": 4.0,
+      "dir": "diag"
+    },
+    {
+      "x": 14.0,
+      "y": 9.0,
+      "width": 4.0,
+      "dir": "diag"
+    }
+  ],
+  "furnitures": [
+    {
+      "type": "king_bed",
+      "x": 11.0,
+      "y": 14.0,
+      "width": 6.5,
+      "height": 7.0,
+      "rotation": -36
+    },
+    {
+      "type": "king_bed",
+      "x": 19.0,
+      "y": 8.0,
+      "width": 6.5,
+      "height": 7.0,
+      "rotation": -36
+    },
+    {
+      "type": "wc",
+      "x": 2.0,
+      "y": 22.0,
+      "width": 1.5,
+      "height": 2.0,
+      "rotation": 0
+    },
+    {
+      "type": "kitchen_stove",
+      "x": 24.5,
+      "y": 25.0,
+      "width": 2.0,
+      "height": 1.5,
+      "rotation": 90
+    },
+    {
+      "type": "kitchen_sink",
+      "x": 21.0,
+      "y": 30.0,
+      "width": 2.0,
+      "height": 1.5,
+      "rotation": 0
+    }
+  ]
+}
